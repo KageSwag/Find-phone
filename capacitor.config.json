@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.claptofind",
+  "appName": "ClapToFind",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
